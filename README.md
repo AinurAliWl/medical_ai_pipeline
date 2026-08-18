@@ -381,11 +381,11 @@ jupyter>=1.0.0
 **Ali Ainur**
 
 <p align="center">
-  <a href="mailto:ainurali@gmail.com">
+  <a href="mailto:ainurali.wl@gmail.com">
     <img src="https://img.shields.io/badge/Email-ali.ainur%40example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://github.com/Ainuralin">
-    <img src="https://img.shields.io/badge/GitHub-@Ainuralin-181717?style=for-the-badge&logo=github&logoColor=white">
+  <a href="https://github.com/AinurAliWl">
+    <img src="https://img.shields.io/badge/GitHub-@AinurAliWl-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
 
@@ -394,4 +394,4 @@ jupyter>=1.0.0
 
 ## 📄 License
 
-MIT License © 2026 Ali Ainur
+This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
