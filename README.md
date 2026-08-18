@@ -374,21 +374,6 @@ jupyter>=1.0.0
 - Clinical validation pathway
 - Dual-use mitigation
 
----
-
-## 📬 Contact
-
-**Ali Ainur**
-
-<p align="center">
-  <a href="mailto:ainurali.wl@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ali.ainur%40example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://github.com/AinurAliWl">
-    <img src="https://img.shields.io/badge/GitHub-@AinurAliWl-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
 
 ---
 
