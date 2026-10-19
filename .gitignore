@@ -1,0 +1,21 @@
+.venv/
+verify-env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+kaggle.json
+data/
+artifacts/
+*.zip
+
+# Local environments, data and model weights
+.venv*/
+.env.*
+*.pt
+*.pth
+*.bin
+*.safetensors

@@ -1,0 +1,3 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+-c constraints-verified-cpu.txt
+-e .[nlp,api,dev]

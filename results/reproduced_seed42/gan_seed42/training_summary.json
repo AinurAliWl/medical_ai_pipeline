@@ -1,0 +1,12 @@
+{
+  "training_samples": 3000,
+  "training_class_counts": {
+    "glioma": 793,
+    "pituitary": 768,
+    "meningioma": 728,
+    "notumor": 711
+  },
+  "quality_evaluated": false,
+  "privacy_guarantee_evaluated": false,
+  "note": "Loss curves and sample grids do not prove anatomical validity, privacy or absence of mode collapse."
+}

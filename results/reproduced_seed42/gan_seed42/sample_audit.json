@@ -1,0 +1,7 @@
+{
+  "generated_samples": 20,
+  "feature_space": "RGB average-pooled to 16x16",
+  "mean_nearest_training_rmse": 0.14345794916152954,
+  "mean_pairwise_generated_rmse": 0.2911839187145233,
+  "limitations": "A small-sample similarity audit cannot establish privacy, clinical realism or absence of mode collapse."
+}

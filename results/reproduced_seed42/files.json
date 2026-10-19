@@ -1,0 +1,107 @@
+[
+  {
+    "file": "mri_resnet18_seed42/validation_metrics.json",
+    "bytes": 3522,
+    "sha256": "e443c0bb4425c717c00417f2fb1c75c6dd593750036ea2ff9d0391415070875f"
+  },
+  {
+    "file": "mri_resnet18_seed42/history.csv",
+    "bytes": 716,
+    "sha256": "9bae265568c2a25cabc9679ed242b1899b4263c7ca09a90fc6fbaad6ccc702e8"
+  },
+  {
+    "file": "mri_resnet50_seed42/validation_metrics.json",
+    "bytes": 3558,
+    "sha256": "4bdfbf09665ee9484506404d1a7bb53050cba917c0723f25a214f14c7770b5df"
+  },
+  {
+    "file": "mri_resnet50_seed42/history.csv",
+    "bytes": 712,
+    "sha256": "1d2f2f3b808858835a0e0b7d2fbfa5719becb07ae5bf2e293cf061118a489995"
+  },
+  {
+    "file": "nlp_lstm_seed42/validation_metrics.json",
+    "bytes": 4241,
+    "sha256": "638983c5ab2f6b7296ea2725ed4b049cc5dbcdff240cfb7ed9a1ee70f2a832bb"
+  },
+  {
+    "file": "nlp_lstm_seed42/history.csv",
+    "bytes": 704,
+    "sha256": "06485cca71a48b3f7f12b592ccf8faee7a57907331fad59a0d2a85f93f61a5b2"
+  },
+  {
+    "file": "nlp_biobert_seed42/validation_metrics.json",
+    "bytes": 4243,
+    "sha256": "5069ebf9ae97f899521ada188b1b18cbc91e0badf807bfb6bdf5fb41599f09fa"
+  },
+  {
+    "file": "nlp_biobert_seed42/history.csv",
+    "bytes": 454,
+    "sha256": "e79008ad2f7da8bbccd3bf71f5cf23e43a7b3a68a6aa946ee29794720145f108"
+  },
+  {
+    "file": "mri_resnet50_seed42/evaluation/test_metrics.json",
+    "bytes": 1834,
+    "sha256": "fa966c77384e75fc702071582af2f79f883690f053cc8a437adc1db5da1ebeb0"
+  },
+  {
+    "file": "mri_resnet50_seed42/evaluation/test_confusion_matrix.png",
+    "bytes": 35608,
+    "sha256": "93b11c31608fc3964d26394d7c6fb68ade989552502c99e1b81101bf1a73aa2f"
+  },
+  {
+    "file": "nlp_lstm_seed42/evaluation/test_metrics.json",
+    "bytes": 2215,
+    "sha256": "587aef8407af283d2cf1949592d7c3ecf0599a596b11daa6668bbedfa068e72a"
+  },
+  {
+    "file": "nlp_lstm_seed42/evaluation/test_confusion_matrix.png",
+    "bytes": 55800,
+    "sha256": "e2b613f523f3823fbe6f2bd1c4a4d70e41ecf4b611fbbc9ed39cde198e2cd639"
+  },
+  {
+    "file": "nlp_biobert_seed42/evaluation/test_metrics.json",
+    "bytes": 2210,
+    "sha256": "b27f4af34fe33403088317a3b079bfde4b3ded2a07a9f75389a57ca502b671b7"
+  },
+  {
+    "file": "nlp_biobert_seed42/evaluation/test_confusion_matrix.png",
+    "bytes": 56678,
+    "sha256": "f2a8020acab095e8b7a96202f0bf03a7955c2ef7f9bf196f6dae17ffb0b0a7f1"
+  },
+  {
+    "file": "gan_seed42/training_summary.json",
+    "bytes": 343,
+    "sha256": "db2160eca4f37a732b43540fe8a1bcd731850cd6138bdf10ab28ea4e6e2027e1"
+  },
+  {
+    "file": "gan_seed42/sample_audit.json",
+    "bytes": 318,
+    "sha256": "6f91145cf93c1025d9ef4d908145ec6c6b73ef5cd6862d9b114fc66551e3e135"
+  },
+  {
+    "file": "gan_seed42/nearest_training_neighbors.csv",
+    "bytes": 1140,
+    "sha256": "a27e20a7386a046c5b966087c0c7aca86c0e0f5ab8dc1eac4a393b10f89c0c1e"
+  },
+  {
+    "file": "gan_seed42/nearest_training_neighbors.png",
+    "bytes": 377330,
+    "sha256": "ea5634fce8217b6a3f013e6e82f339eee8bb6d9200e755e5d29462c0b0b51642"
+  },
+  {
+    "file": "gan_seed42/fixed_samples_epoch_030.png",
+    "bytes": 231265,
+    "sha256": "cc267bcc53fd4f18692505476cdf558df272077dbeb764d30d49e447571f1d64"
+  },
+  {
+    "file": "benchmark_resnet50_seed42/benchmark.json",
+    "bytes": 8972,
+    "sha256": "4a9f9997bb61227c787c3861ee9e093eca672a9f0dfe3a386a99579e62b5282c"
+  },
+  {
+    "file": "benchmark_resnet50_seed42/comparison.csv",
+    "bytes": 447,
+    "sha256": "76a936c2ee175d3c22b00cbedc41a70992329f619a7714bd1072c73aebfe9412"
+  }
+]

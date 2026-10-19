@@ -1,0 +1,35 @@
+{
+  "verified_utc": "2026-10-16T05:53:35.047681+00:00",
+  "python": "3.12.14",
+  "platform": "Linux",
+  "device": "CPU",
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "transformers": "4.57.6",
+    "numpy": "2.5.2",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "fastapi": "0.143.2",
+    "pytest": "9.1.1"
+  },
+  "test_results": {
+    "tests": 22,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": "passed",
+  "notebook": "schema/syntax validated; no saved execution outputs",
+  "credentials": "removed credential absent from every deliverable file",
+  "legacy_checkpoints": "both original checkpoint files preserved byte-for-byte",
+  "dependency_resolution": "clean-install dry run passed for the captured CPU constraints",
+  "resolved_packages": 63,
+  "not_verified": [
+    "full training/evaluation on original datasets",
+    "CUDA benchmarks",
+    "Docker image build",
+    "remote GitHub Actions execution",
+    "clinical quality or demographic fairness"
+  ]
+}
